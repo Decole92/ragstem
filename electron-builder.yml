@@ -1,0 +1,22 @@
+appId: com.ragstem.desktop
+productName: RAGStem
+directories:
+  output: release
+files:
+  - dist/**
+  - dist-electron/**
+  - package.json
+asarUnpack:
+  - "**/node_modules/better-sqlite3/**"
+  - "**/node_modules/@lancedb/**"
+  - "**/node_modules/@huggingface/**"
+  - "**/node_modules/onnxruntime-node/**"
+  - "**/node_modules/sharp/**"
+mac:
+  target: dmg
+  category: public.app-category.finance
+win:
+  target: nsis
+linux:
+  target: AppImage
+npmRebuild: true

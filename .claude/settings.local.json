@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/decolemills/Library/Application Support/**)",
+      "Bash(node -p \"process.arch\")"
+    ]
+  }
+}
